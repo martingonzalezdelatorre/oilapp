@@ -1,0 +1,7 @@
+Novedades de Gasolineras Cerca:
+
+• Planificador de viajes mejorado: calcula tu ruta en coche y muestra las gasolineras del camino con su precio.
+• Mapa con las gasolineras cercanas y precios coloreados de verde (barato) a rojo (caro).
+• Filtros por combustible: Gasolina 95, Gasolina 98, Diésel y Diésel +.
+• "Cómo llegar" con Google Maps o Waze.
+• Mejoras de rendimiento y estabilidad.
